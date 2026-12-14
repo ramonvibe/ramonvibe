@@ -59,10 +59,9 @@
 
 ### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,go,cs,dotnet,ruby,react,vue,vite,tailwind,tauri,nodejs,fastapi,flask,rails,postgres,sqlite,docker,git,linux,arch&perline=11&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cs,dotnet,ruby,react,vue,vite,tailwind,tauri,nodejs,fastapi,flask,rails,postgres,sqlite,docker,git,linux,arch&perline=11&theme=light" alt="TypeScript, JavaScript, Python, Go, C#, .NET, Ruby, React, Vue, Vite, Tailwind, Tauri, Node.js, FastAPI, Flask, Rails, PostgreSQL, SQLite, Docker, Git, Linux, Arch">
-</picture>
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,cs,dotnet,ruby&perline=11" alt="TypeScript, JavaScript, Python, Go, C#, .NET, Ruby"><br>
+<img src="https://skillicons.dev/icons?i=react,vue,vite,tailwind,tauri,nodejs,fastapi,flask,rails&perline=11" alt="React, Vue, Vite, Tailwind, Tauri, Node.js, FastAPI, Flask, Rails"><br>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,docker,git,linux,arch&perline=11" alt="PostgreSQL, SQLite, Docker, Git, Linux, Arch">
 
 <br><br>
 
