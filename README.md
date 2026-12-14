@@ -51,9 +51,10 @@
 |---|---|---|
 | [**Feira Vizinha**](https://github.com/ramonvibe/feira-vizinha) | A feira do bairro no celular: produtores locais e clientes por perto, com GPS e raio de entrega.<br><sub>The neighborhood market on your phone, with GPS and delivery radius.</sub> | `React` `TypeScript` `Tailwind` |
 | [**Motion**](https://github.com/ramonvibe/Issue-Tracker) | Issue tracker para times pequenos: projetos, sprints, releases e horas.<br><sub>Issue tracker for small teams: projects, sprints, releases and time tracking.</sub> | `Hono` `React` `Drizzle` |
-| [**1984**](https://github.com/ramonvibe/1984) | Gerenciador de projetos e sprints num monólito Go, sem build de JavaScript.<br><sub>Project and sprint manager as a Go monolith, zero JS build.</sub> | `Go` `PostgreSQL` |
-| [**NassauTickets**](https://github.com/ramonvibe/NassauTickets) | Sistema de senhas para laboratório: totem, chamada, painel de TV e relatórios.<br><sub>Queue ticket system for a clinical lab: kiosk, calls, TV panel, reports.</sub> | `Node.js` `JavaScript` |
-| [**GitQuest**](https://github.com/ramonvibe/git-trainer) | Treino interativo de Git direto no navegador.<br><sub>Interactive Git training in the browser.</sub> | `HTML` `JS` |
+| [**1984**](https://github.com/ramonvibe/1984) | Primeira versão do Motion: monólito Go com HTML renderizado no servidor.<br><sub>Motion's predecessor: Go monolith with server-rendered HTML.</sub> | `Go` `PostgreSQL` |
+| [**NassauTickets**](https://github.com/ramonvibe/NassauTickets) | Sistema de senhas para laboratório: totem, chamada, painel de TV e relatórios.<br><sub>Queue ticket system for a clinical lab: kiosk, calls, TV panel, reports.</sub> | `Java` `Spring Boot` `MySQL` `React` |
+| [**GitQuest**](https://github.com/ramonvibe/git-trainer) · [demo](https://ramonvibe.github.io/git-trainer/) | Treino de Git no navegador: 30 questões num terminal simulado.<br><sub>Git training in the browser: 30 questions in a simulated terminal.</sub> | `HTML` `JS` |
+| [**Boccaccio**](https://github.com/ramonvibe/boccaccio) · [demo](https://ramonvibe.github.io/boccaccio/) | Editor de livros no navegador, sem instalar nada, com exportação para PDF.<br><sub>Book editor in the browser, nothing to install, PDF export.</sub> | `HTML` `JS` |
 
 <br>
 
